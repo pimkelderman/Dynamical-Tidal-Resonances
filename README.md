@@ -12,4 +12,4 @@ For this dynamic case data it works similar:
       - When a resonance has k+m = even,   multiply by m3/b^3. 
       - When a resonance has k+m = odd,    multiply by m3/b^3 * Sqrt[ (1+m3)/b ]  
 
-**Important:** This data is for perturber inclination \theta_y = \pi/4 
+**Note:** This data is for perturber inclination θ_y = π/4.
